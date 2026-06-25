@@ -1,0 +1,10 @@
+# LLM configuration — safe to commit
+# Secrets (base_url, api_key) go in llm_secrets.local.yaml (gitignored)
+
+model:
+  id: qwen3_6_35B_A3B   # model name as served by SGLang
+  max_tokens: 8000
+  timeout: 300                     # subprocess timeout in seconds
+
+agent:
+  system_prompt: "You are a coding agent at {cwd}. Use bash to solve tasks. Act, don't explain."
